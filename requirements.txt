@@ -1,0 +1,14 @@
+torch>=2.0.0
+torchvision>=0.15.0
+av>=10.0.0
+pandas
+numpy
+tqdm
+fastapi
+uvicorn
+streamlit
+opencv-python-headless
+tensorboard
+scikit-learn
+python-multipart
+ultralytics
